@@ -7,4 +7,4 @@ healthcheckPath = "/health"
 healthcheckTimeout = 30
 restartPolicyType = "ON_FAILURE"
 restartPolicyMaxRetries = 3
-startCommand = "uv run main.py --transport streamable-http --tools drive docs sheets calendar tasks"
+startCommand = "uv run main.py --transport streamable-http --permissions drive:full docs:full sheets:full tasks:full calendar:readonly"
